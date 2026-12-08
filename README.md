@@ -5,7 +5,8 @@
 ## Group Members
 
 1. **Diviyah Kumara Rajah** — GitHub: Diviyah13
-2. **Group Member 2** — rosmaili@graduate.utm.my
+2. **Group Member 2** : ROSMAILI BINTI IBRAHIM
+3. **Group Member 3** : Suvitra
 
 ## Project Overview
 
