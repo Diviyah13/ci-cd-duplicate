@@ -35,13 +35,6 @@ The original dataset contained 6 rows and 3 columns. After duplicate removal, th
 
 The local automated test passed successfully, confirming that the processed dataset contained no duplicate rows.
 
-## Team Members
-
-**Diviyah Kumara Rajah:**
-
-**Rosmaili** 
-**Suvitra** 
-
 ## CI/CD Workflow
 
 GitHub Actions is configured to run automated tests when changes are pushed to the main branch or submitted through a pull request. This supports continuous integration, early error detection and iterative improvement.# ci-cd-duplicate
